@@ -48,3 +48,7 @@ Every trigger goes through `AppDelegate.trigger(file:destination:completion:)`. 
 ## Develop
 
 `make test`, `make run`. `make app IDENTITY=-` signs ad hoc, but macOS then asks for permission again after each build.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
