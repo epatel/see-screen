@@ -12,6 +12,14 @@ flowchart LR
     mark --> file[~/.see-screen/shot-*.png]
 ```
 
+## Requirements
+
+- macOS 14 or later
+- Swift 6 or later: Xcode 16+, or its command line tools (`xcode-select --install`). Running the tests needs Xcode.
+- Optional: an Apple Development certificate, which Xcode creates when you sign in with an Apple ID. `make` finds it by itself. Without one the app is signed ad hoc, and macOS asks for the Screen Recording permission again after every build.
+
+`~/.local/bin` must be on your `PATH` for the `see-screen` command.
+
 ## Install
 
     make install
