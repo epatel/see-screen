@@ -37,8 +37,19 @@ Claude can also ask for a capture itself with `see-screen shot`. `see-screen ann
 
 ### Let agents wait for captures
 
-Choose **Copy Agent Prompt** in the menu and paste it into an agent (or tell Claude "wait for my screenshots").
-The agent runs `see-screen watch --name "css fix"` in the background, or in a subagent, and wakes up when you send it a capture.
+In Claude Code, say one of these:
+
+    Wait for my screenshots. Use the name "css fix".
+    Wait for my screenshots with a background subagent. Use the name "css fix".
+
+For other agents, choose **Copy Agent Prompt** in the menu and paste it. `see-screen prompt` prints the same text.
+
+| | The agent waits itself | A subagent waits |
+|---|---|---|
+| Who sees the image | The agent | The subagent, which describes it to the agent |
+| Best for | Fine visual details | Keeping images out of the agent's context, or agents that cannot run background commands |
+
+Either way `see-screen watch --name "css fix"` does the waiting. It exits when you send a capture, which wakes the agent, and the agent then starts it again.
 
 Several agents can wait at once. Pick one under **Send to** when you annotate (⌘1–9, ⌘0 for the clipboard), or start from its name in the menu.
 The last agent you used is preselected. One that is busy with a capture gets the next when it waits again.
