@@ -39,10 +39,17 @@ Claude can also ask for a capture itself with `see-screen shot`. `see-screen ann
 
 ![Four steps: an agent waits, you capture part of the screen, you annotate it with an arrow and a label, and it becomes a PNG file](docs/how-it-works.png)
 
-In Claude Code, say one of these:
+After installing, paste this setup prompt into Claude Code:
 
-    Wait for my screenshots. Use the name "css fix".
-    Wait for my screenshots with a background subagent. Use the name "css fix".
+```text
+Wait for my screenshots. Use an appropriate name
+```
+
+The agent picks a short name for what it is working on, and you see that name under **Send to**. To choose the name yourself, or to use a subagent:
+
+```text
+Wait for my screenshots with a background subagent. Use the name "css fix".
+```
 
 For other agents, choose **Copy Agent Prompt** in the menu and paste it. `see-screen prompt` prints the same text.
 
