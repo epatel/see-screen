@@ -1,7 +1,10 @@
 import Foundation
 
 enum AgentPrompt {
-    /// Instructions to paste into an agent so that it waits for captures.
+    /// What the user pastes into an agent. The pointer is for agents without the skill.
+    static let short = "Wait for my screenshots. Use an appropriate name. Run `see-screen prompt` for instructions."
+
+    /// The full instructions, printed by `see-screen prompt`.
     static var text: String {
         let path = Bundle.main.executableURL?.resolvingSymlinksInPath().path ?? "see-screen"
         let command = "'" + path.replacingOccurrences(of: "'", with: "'\\''") + "'"

@@ -200,7 +200,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
     @objc private func copyPrompt() {
         NSPasteboard.general.clearContents()
-        NSPasteboard.general.setString(AgentPrompt.text, forType: .string)
+        NSPasteboard.general.setString(AgentPrompt.short, forType: .string)
     }
 
     @objc private func toggleLogin() {

@@ -51,7 +51,7 @@ The agent picks a short name for what it is working on, and you see that name un
 Wait for my screenshots with a background subagent. Use the name "css fix".
 ```
 
-For other agents, choose **Copy Agent Prompt** in the menu and paste it. `see-screen prompt` prints the same text.
+For other agents, choose **Copy Agent Prompt** in the menu and paste it. It is the same sentence, plus a pointer to `see-screen prompt`, which prints the full instructions.
 
 | | The agent waits itself | A subagent waits |
 |---|---|---|
