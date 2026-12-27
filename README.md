@@ -37,6 +37,8 @@ Claude can also ask for a capture itself with `see-screen shot`. `see-screen ann
 
 ### Let agents wait for captures
 
+![Four steps: an agent waits, you capture part of the screen, you annotate it with an arrow and a label, and it becomes a PNG file](docs/how-it-works.png)
+
 In Claude Code, say one of these:
 
     Wait for my screenshots. Use the name "css fix".
